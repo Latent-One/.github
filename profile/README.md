@@ -1,6 +1,6 @@
 # Latent One
 
-*Finding the latent structure in computational problems.*
+**Finding the latent structure in computational problems.**
 
 AI is making everything that has already been written down available to everyone, which means the advantage now sits with whoever produces observations that don't exist yet, and those only come from running experiments, pushing tools past their usual limits and keeping a careful record of what happens. That's what we work on: building instruments that make experiments cheap and fully recorded, and using AI to read those records from angles we would otherwise miss, recombining ideas and suggesting the next thing to try, while leaving the final word to physics and measurement. We also take seriously that words are only one way to carry information, since a crystal structure, a phonon spectrum or a formation energy holds things a sentence can't, so our tools keep each kind of data in its own form instead of flattening everything into text.
 
